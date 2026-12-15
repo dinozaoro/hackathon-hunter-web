@@ -1,8 +1,9 @@
-import { NextResponse } from "next/server";
+import { NextResponse, type NextRequest } from "next/server";
 import { SESSION_COOKIE } from "@/lib/auth";
 
-export async function POST() {
-  const response = NextResponse.json({ ok: true });
+// Appelée par un simple formulaire HTML : on redirige ensuite vers /login (303 = suivre en GET).
+export async function POST(request: NextRequest) {
+  const response = NextResponse.redirect(new URL("/login", request.url), 303);
   // Mêmes attributs qu'à la création, avec une date expirée : le navigateur le supprime.
   response.cookies.set(SESSION_COOKIE, "", {
     httpOnly: true,
