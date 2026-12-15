@@ -11,7 +11,9 @@ export function SiteHeader() {
       <Link href="/" className="rounded-lg outline-none focus-visible:ring-2 focus-visible:ring-ring">
         <Image src="/logo.png" alt="Hackathon Hunter" width={120} height={60} priority />
       </Link>
-      <NavLinks />
+      <div className="order-last w-full sm:order-none sm:w-auto">
+        <NavLinks />
+      </div>
       {/* Simple formulaire : la déconnexion fonctionne même sans JavaScript. */}
       <form action="/api/auth/logout" method="post" className="ml-auto">
         <Button type="submit" variant="outline" size="lg">
