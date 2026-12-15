@@ -1,0 +1,2 @@
+# Faux positif : clé factice utilisée uniquement dans les tests.
+57bae0d6ae9bd6041b2f51a08b598cbf44e641c7:tests/auth.test.ts:generic-api-key:9
