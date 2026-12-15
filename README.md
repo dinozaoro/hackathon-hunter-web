@@ -1,15 +1,24 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset=".github/assets/logo-horizontal-dark.svg">
-  <img src=".github/assets/logo-horizontal.svg" alt="Hackathon Hunter" width="520">
-</picture>
+<img src=".github/assets/logo.png" alt="Hackathon Hunter" width="480">
 
 <p>Tableau de bord privé qui affiche les hackathons repérés chaque jour par <code>hackathon-hunter</code>.</p>
 
 [![CI](https://github.com/dinozaoro/hackathon-hunter-web/actions/workflows/ci.yml/badge.svg)](https://github.com/dinozaoro/hackathon-hunter-web/actions/workflows/ci.yml)
 [![Licence](https://img.shields.io/github/license/dinozaoro/hackathon-hunter-web)](#)
 [![Node](https://img.shields.io/badge/node-%3E%3D24-5BA03A?logo=nodedotjs&logoColor=white)](.nvmrc)
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&logo=shadcnui&logoColor=white)
+![jose](https://img.shields.io/badge/jose-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![zod](https://img.shields.io/badge/zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
+![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
 </div>
 
@@ -156,17 +165,3 @@ Sans cette protection, `gh pr merge --auto` fusionne immédiatement, même si la
 - **En-têtes** : Content-Security-Policy, `X-Frame-Options: DENY`, `X-Content-Type-Options: nosniff`, `Referrer-Policy: strict-origin-when-cross-origin`.
 - **Secrets** : `.env*` est ignoré par Git (sauf `.env.example`), et gitleaks bloque toute clé committée par erreur.
 - **Déconnecter toutes les sessions** : changer `JWT_SECRET` puis redéployer.
-
-## Stack
-
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&logo=shadcnui&logoColor=white)
-![jose](https://img.shields.io/badge/jose-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
-![zod](https://img.shields.io/badge/zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white)
-![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
-![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
