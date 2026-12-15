@@ -6,7 +6,7 @@ import { createSessionToken, verifyCredentials, verifySessionToken, SESSION_COOK
 import { recordFailure, resetFailures, retryAfterSeconds } from "@/lib/rate-limit";
 import { proxy } from "@/proxy";
 
-const SECRET = "test-secret-qui-fait-au-moins-32-caracteres";
+const SECRET = "test-secret-qui-fait-au-moins-32-caracteres"; // gitleaks:allow (clé factice de test)
 
 beforeAll(() => {
   process.env.ALLOWED_EMAILS = "alice@example.com, Bob@Example.com";
