@@ -3,6 +3,7 @@
 // ne partent jamais vers le navigateur.
 import bcrypt from "bcryptjs";
 import { SignJWT, jwtVerify } from "jose";
+import { cookies } from "next/headers";
 
 /** Nom du cookie qui contient le JWT de session. */
 export const SESSION_COOKIE = "hh_session";
@@ -63,4 +64,13 @@ export async function verifySessionToken(token: string | undefined): Promise<str
   } catch {
     return null;
   }
+}
+
+/**
+ * Vérification en profondeur pour les routes et pages serveur :
+ * le proxy filtre déjà les requêtes, mais on ne s'appuie pas uniquement sur lui.
+ */
+export async function isAuthenticated(): Promise<boolean> {
+  const token = (await cookies()).get(SESSION_COOKIE)?.value;
+  return (await verifySessionToken(token)) !== null;
 }
