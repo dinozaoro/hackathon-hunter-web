@@ -83,7 +83,7 @@ export function HackathonCard({ hackathon: h, now }: { hackathon: Hackathon; now
         rel="noopener noreferrer"
         className={cn(buttonVariants({ variant: "outline", size: "lg" }), "mt-auto self-start rounded-full px-4")}
       >
-        Site officiel
+        {h.source === "presse" ? "Lire l’article" : "Site officiel"}
         <ExternalLinkIcon data-icon="inline-end" aria-hidden />
         <span className="sr-only">(nouvel onglet)</span>
       </a>
