@@ -18,7 +18,7 @@ const HACKATHONS_PATH = "data/hackathons.json";
 const STATUS_PATH = "data/status.json";
 
 /**
- * Lit un fichier du repo privé via l'API GitHub (contents), mis en cache 10 minutes.
+ * Lit un fichier du repo hackathon-hunter via l'API GitHub (contents), mis en cache 10 minutes.
  * On renvoie l'erreur au lieu de la lever : Next.js masque les messages d'erreur
  * levés dans un cache en production. Une erreur n'est gardée qu'une minute.
  */
