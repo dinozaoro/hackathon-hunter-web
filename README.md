@@ -2,7 +2,7 @@
 
 <img src=".github/assets/logo.png" alt="Hackathon Hunter" width="480">
 
-<p>Tableau de bord privé qui affiche les hackathons repérés chaque jour par <code>hackathon-hunter</code>.</p>
+<p>Tableau de bord privé qui affiche les hackathons repérés chaque jour par <a href="https://github.com/dinozaoro/hackathon-hunter"><code>hackathon-hunter</code></a>.</p>
 
 [![CI](https://github.com/dinozaoro/hackathon-hunter-web/actions/workflows/ci.yml/badge.svg)](https://github.com/dinozaoro/hackathon-hunter-web/actions/workflows/ci.yml)
 [![Licence](https://img.shields.io/github/license/dinozaoro/hackathon-hunter-web)](#)
